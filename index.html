@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Website cá nhân của Đào Gia Bảo, học sinh lớp 12A5.">
+<title>Trang chủ | Đào Gia Bảo</title>
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+  <div class="brand"><div class="brand-mark">GB</div><div><h1>ĐÀO GIA BẢO</h1><p>PERSONAL WEBSITE · 12A5 · THPT LÊ HỒNG PHONG</p></div></div>
+</div></header>
+<nav class="main-nav"><div class="nav-inner">
+  <a href="index.html">Trang chủ</a><a href="gioi-thieu.html">Giới thiệu</a><a href="hoc-tap.html">Học tập</a><a href="tin-hoc-chi-tiet.html">Tin học chi tiết</a><a href="so-thich.html">Sở thích</a><a href="ket-noi.html">Kết nối</a>
+</div></nav>
+<main class="container">
+
+<section class="hero">
+  <div><div class="eyebrow">Welcome to my website</div><h2>Xin chào, mình là Đào Gia Bảo!</h2>
+  <p>Chào mừng bạn đến với không gian cá nhân của mình. Đây là nơi chia sẻ thông tin, sở thích, hành trình học tập và những điều mình yêu thích.</p>
+  <a class="btn" href="gioi-thieu.html">Khám phá website →</a> <a class="btn secondary" href="hoc-tap.html">Ôn tập Tin học 12</a></div>
+  <div class="hero-photo"><img src="assets/profile.webp" alt="Ảnh chân dung Đào Gia Bảo"></div>
+</section>
+<h2 class="section-title">Khám phá các chuyên mục</h2>
+<section class="grid">
+  <article class="card"><div class="card-icon">👤</div><h3>Giới thiệu bản thân</h3><p>Thông tin cá nhân, trường lớp, mục tiêu và ước mơ.</p><a href="gioi-thieu.html">Xem chi tiết →</a></article>
+  <article class="card"><div class="card-icon">📚</div><h3>Góc học tập</h3><p>Bảng tổng hợp kiến thức HTML &amp; CSS Tin học 12 từ Bài 7 đến Bài 18, có tìm kiếm.</p><a href="hoc-tap.html">Mở bảng tra cứu →</a></article>
+  <article class="card"><div class="card-icon">⚽</div><h3>Sở thích</h3><p>Bóng đá, Cristiano Ronaldo, phim ảnh và ẩm thực yêu thích.</p><a href="so-thich.html">Khám phá →</a></article>
+</section>
+<section class="panel" style="margin-top:18px"><h3>Mục lục nhanh</h3><div class="toc"><ul>
+<li><a href="gioi-thieu.html">01 · Thông tin cá nhân</a></li><li><a href="so-thich.html#ronaldo">02 · Cầu thủ yêu thích</a></li>
+<li><a href="so-thich.html#phim">03 · Phim yêu thích</a></li><li><a href="hoc-tap.html#bang-kien-thuc">04 · Tra cứu Tin học 12</a></li>
+<li><a href="ket-noi.html">05 · Kết nối với mình</a></li></ul></div></section>
+
+</main>
+
+<div class="music-player" role="region" aria-label="Trình phát nhạc">
+  <div class="music-info"><strong>♫ Nhạc nền website</strong><small id="musicStatus">Sẵn sàng phát · Thêm assets/nhac-nen.mp3</small></div>
+  <button id="musicPlay" type="button">▶ Phát</button><button id="musicStop" type="button">■ Dừng</button>
+  <label>Âm lượng <input id="musicVolume" type="range" min="0" max="1" step="0.05" value="0.5"></label>
+  <label><input id="musicLoop" type="checkbox" checked> Lặp</label>
+  <audio id="siteMusic" preload="none" loop><source src="assets/nhac-nen.mp3" type="audio/mpeg"></audio>
+</div>
+<footer class="site-footer">© 2026 Đào Gia Bảo · Website cá nhân · Lớp 12A5</footer>
+</body></html>
